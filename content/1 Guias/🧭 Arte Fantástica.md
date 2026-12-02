@@ -7,7 +7,7 @@ publish: false
 Essa guia fala sobre arte fantástica a partir de uma homologia entre literatura e artes visuais.
 
 
-* [[O Fantástico nas Artes Visuais]]
+* [[🌱 O Fantástico nas Artes Visuais]]
 * [[A modernidade e o fantástico]]
 * [[O Tempo Fantástico]]
 
