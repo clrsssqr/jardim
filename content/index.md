@@ -5,8 +5,7 @@ publish: true
 
 
 
-
-<div style="font-size: 4em;">🐇🌱🌻🪲🌳</div>
+# O que é isso aqui? #
 
 Este espaço é um experimento onde vou compartilhar meu processo de pesquisa e arte publicamente (ainda que escondidinho), inspirada no conceito de jardim digital. Tem um quê de nostalgia dos sites que diziam "aqui você vai encontrar fotos minhas, letras de música" e um gif de um operário dizendo "este site está eternamente em construção". 
 
@@ -14,7 +13,7 @@ A ideia é fugir da rigidez acadêmica e da performance das redes sociais. Aqui 
 
 Para começar, você pode ver abaixo [[content/index#^1e3819|como funciona]] o jardim virtual ou saber que ando fazendo por [[content/index#^65365d|agora]].
 
-Se quiser trocar uma ideia sobre algo que viu aqui, fique à vontade para falar comigo! Meu  [[content/index#^be5bd5|email]] estã lá embaixo.
+Se quiser trocar uma ideia sobre algo que viu aqui, fique à vontade para falar comigo! Meu  [[content/index#^be5bd5|email]] está lá embaixo.
 
 ___
 # Como funciona #
@@ -22,12 +21,15 @@ ___
 ^2a0c57
 
 
-Os textos são classificados conforme o grau de maturidade. ^1e3819
+A ideia é ir construindo conhecimento aos poucos, fora da ideia de timeline dos blogs e das redes sociais. Por isso os textos são classificados conforme o grau de maturidade:
+
+^1e3819
 ### 🥜  Sementes  - Ideias a serem desenvolvidas#
 
 ### 🌱  Brotos - Textos em desenvolvimento #
 
 ### 🌳   Árvores - Ideias já elaboradas e organizadas#
+### 🪨  Pedras  - Fontes de informação, não são apra serem desenvolvidas.#
 
 ___
 # Agora
