@@ -4,8 +4,9 @@ publish: true
 ---
 
 
+[[#O que é isso aqui?]] . [[#Como funciona?]] . [[#Agora]] . [[#Contato]]
 
-# O que é isso aqui? #
+## O que é isso aqui? ##
 
 Este espaço é um experimento onde vou compartilhar meu processo de pesquisa e arte publicamente (ainda que escondidinho), inspirada no conceito de jardim digital. Tem um quê de nostalgia dos sites que diziam "aqui você vai encontrar fotos minhas, letras de música" e um gif de um operário dizendo "este site está eternamente em construção". 
 
@@ -16,7 +17,7 @@ Para começar, você pode ver abaixo [[content/index#^1e3819|como funciona]] o j
 Se quiser trocar uma ideia sobre algo que viu aqui, fique à vontade para falar comigo! Meu  [[content/index#^be5bd5|email]] está lá embaixo.
 
 ___
-# Como funciona #
+## Como funciona? ##
 
 ^2a0c57
 
@@ -32,7 +33,7 @@ A ideia é ir construindo conhecimento aos poucos, fora da ideia de timeline dos
 ### 🪨  Pedras  - Fontes de informação, não são apra serem desenvolvidas.#
 
 ___
-# Agora
+## Agora ##
 
 ^65365d
 
@@ -45,7 +46,7 @@ O que ando fazendo:
 - Dando aula de *motion design* de vez em quando na graduação e pós-graduação da ECDD.
 
 ___
-# Contato
+## Contato ##
 
 contato@clarissesiqueira.com ^be5bd5
 
