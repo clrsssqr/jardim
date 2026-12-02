@@ -30,7 +30,10 @@ A ideia é ir construindo conhecimento aos poucos, fora da ideia de timeline dos
 ### 🌱  Brotos - Textos em desenvolvimento #
 
 ### 🌳   Árvores - Ideias já elaboradas e organizadas#
-### 🪨  Pedras  - Fontes de informação, não são apra serem desenvolvidas.#
+### 🪨  Pedras  - Fontes de informação, não são para serem desenvolvidas#
+
+### 🧭 Guias  - Grupos temáticos#
+
 
 ___
 ## Agora ##

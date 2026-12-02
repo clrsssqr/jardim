@@ -6,9 +6,10 @@ publish: false
 ---
 Essa guia fala sobre arte fantástica a partir de uma homologia entre literatura e artes visuais.
 
-* O artigo **O Fantástico nas Artes Visuais** foi publicado na revista Imagem e que pode ser lido [nesse endereço](https://periodicos.unifesp.br/img/pt_BR/article/view/22370).
-* Leia sobre a teoria da literatura fantástica aqui.
-* Esse texto fala sobre o método da homologia entre literatura e artes visuais que utilizei, criado por Aguinaldo José Gonçalves.  
+
+* [[O Fantástico nas Artes Visuais]]
+* [[A modernidade e o fantástico]]
+* [[O Tempo Fantástico]]
 
 
 
