@@ -32,9 +32,9 @@ configuration:
         gray: "#a79d83"
         darkgray: "#000000"
         dark: "#000000"
-        secondary: "#ff004e"
+        secondary: "#6f6f6f"
         tertiary: "#08d996"
-        highlight: #bc74f3
+        highlight: #08d996
         textHighlight: "#00ffae"
       darkMode:
         light: "#161618"
