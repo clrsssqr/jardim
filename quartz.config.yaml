@@ -30,11 +30,11 @@ configuration:
         light: "#ffffff"
         lightgray: "#c4ba9e"
         gray: "#a79d83"
-        darkgray: "#5d543c"
-        dark: "#5f4c2d"
-        secondary: "#bc74f3"
+        darkgray: "#000000"
+        dark: "#000000"
+        secondary: "#ff004e"
         tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        highlight: #bc74f3
         textHighlight: "#fff23688"
       darkMode:
         light: "#161618"
