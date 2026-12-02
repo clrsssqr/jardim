@@ -1,9 +1,9 @@
 ---
 tipo: fonte
-status: semente
+status: pedra
 publish: true
 autor: Borgdorff
-livro/obra: The Conflict of the Faculties
+livro/obra: 🪨 The Conflict of the Faculties
 ---
 Henk Borgdorff
 *The Conflict of the Faculties: Perspectives on Artistic Research and Academia*

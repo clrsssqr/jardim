@@ -49,6 +49,6 @@ Por fim, Enoch atribui a esses espelhos americanos um conjunto de usos que não 
 [^18]: ENOCH, 2006, p. 779.
 
 Fonte:
-![[Enoch - History of mirrors dating back 8000 years#^cd3155]]
+![[🪨 Enoch - History of mirrors dating back 8000 years#^cd3155]]
 
 

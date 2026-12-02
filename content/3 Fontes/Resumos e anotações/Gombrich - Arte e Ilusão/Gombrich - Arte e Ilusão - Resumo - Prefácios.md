@@ -7,7 +7,7 @@ livro/obra: Arte e Ilusão
 ---
 #resumo #percepção #ilusão #gombrich 
 
-Fonte: [[Gombrich - Arte e Ilusão|Gombrich - Arte e Ilusão]]
+Fonte: [[🪨 Gombrich - Arte e Ilusão|Gombrich - Arte e Ilusão]]
 
 # Prefácios (5)
 

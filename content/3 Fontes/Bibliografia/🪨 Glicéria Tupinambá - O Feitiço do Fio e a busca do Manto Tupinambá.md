@@ -1,5 +1,5 @@
 ---
-title: Glicéria Tupinambá - O Feitiço do Fio e a busca do Manto Tupinambá
+title: 🪨 Glicéria Tupinambá - O Feitiço do Fio e a busca do Manto Tupinambá
 tipo: fonte
 status: semente
 publish: false
@@ -7,6 +7,7 @@ autor: Glicéria Tupinambá
 livro/obra: O Feitiço do Fio e a busca do Manto Tupinambá
 ---
 Glicéria Jesus da Silva / Célia Tupinambá
+*O Feitiço do Fio e a busca do Manto Tupinambá*
 Dissertação de mestrado, PPGAS/Museu Nacional-UFRJ, 2024
 
 Disponível em: https://pantheon.ufrj.br/handle/11422/28678

@@ -1,5 +1,5 @@
 ---
-title: Enoch - History of mirrors dating back 8000 years
+title: 🪨 Enoch - History of mirrors dating back 8000 years
 tipo: fonte
 status: semente
 publish: true
@@ -13,7 +13,7 @@ ENOCH, Jay M. History of mirrors dating back 8000 years. **Optometry and Vision 
 %%O artigo "History of Mirrors Dating Back 8000 Years", de 
 Jay M. Enoch, publicado na revista _Optometry and Vision Science_ em 2006, fez uma revisão da história antiga e o desenvolvimento inicial dos espelhos. Ele justifica essa investigação pelo papel que os espelhos desempenharam na refração e na magnificação de imagens durante um longo período que antecede a invenção dos óculos, incluindo seu uso disseminado na antiga Roma¹.
 
-O autor começa observando que os primeiros "espelhos" da humanidade muito provavelmente não foram manufaturados, mas sim poças de água parada e recipientes de pedra ou argila contendo água. Curiosamente, os caracteres chineses para "espelho" (_jian_ e _jing_), a partir de aproximadamente 722 a.C., podem ser traduzidos como "uma grande tina cheia de água"². Feita essa ressalva sobre os espelhos naturais, Enoch afirma que seu interesse está nos primeiros espelhos manufaturados, e adianta uma conclusão que contraria uma crença popular: os espelhos não parecem ter se originado na China³.
+O autor começa observando que os primeiros "espelhos" da humanidade muito provavelmente não foram manufaturados, foram poças d'água parada e recipientes de pedra ou argila contendo água. Curiosamente, os caracteres chineses para "espelho" (_jian_ e _jing_), a partir de aproximadamente 722 a.C., podem ser traduzidos como "uma grande tina cheia de água"². Feita essa ressalva sobre os espelhos naturais, Enoch afirma que seu interesse está nos primeiros espelhos manufaturados, e adianta uma conclusão que contraria uma crença popular: os espelhos não parecem ter se originado na China³.
 
 Os espelhos manufaturados mais antigos conhecidos foram recuperados de túmulos em Çatalhöyük, um assentamento neolítico na Anatólia (atual Turquia central), escavado pelo arqueólogo James Mellaart. O cemitério e as seções mais antigas das construções contendo esses sepultamentos foram datados entre aproximadamente 6000 e 5900 a.C.⁴. Esses espelhos eram fabricados a partir de obsidiana moída e polida — um vidro vulcânico —, tinham superfície reflexiva arredondada, levemente convexa e altamente polida, com diâmetros de aproximadamente 9 cm, e formavam imagens de qualidade surpreendentemente boa⁵. O autor cita o arqueólogo Conolly, para quem não há dúvida de que a função desses objetos era efetivamente especular, já que a superfície refletora era a superfície funcional do artefato⁶. Um detalhe interessante é que esses espelhos parecem ter se originado especificamente em túmulos femininos, com base no conteúdo dos sepultamentos onde foram encontrados⁷.
 

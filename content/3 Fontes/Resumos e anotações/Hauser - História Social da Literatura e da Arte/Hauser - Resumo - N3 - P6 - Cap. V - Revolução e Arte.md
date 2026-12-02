@@ -7,7 +7,7 @@ livro/obra: História Social da Literatura e da Arte
 ---
 #históriadaarte #arteesociedade #literatura #rococo #neoclassicismo #romantismo #hauser 
 
-Fonte: [[Hauser - História Social da Literatura e da Arte]]
+Fonte: [[🪨 Hauser - História Social da Literatura e da Arte]]
 
 # Capítulo V - Revolução e Arte
 
@@ -16,7 +16,7 @@ Fonte: [[Hauser - História Social da Literatura e da Arte]]
 *O naturalismo. O classicismo e a burguesia. O classicismo barroco. O classicismo rococó. O classicismo arqueológico. O classicismo revolucionário. David. A arte programática da revolução. Renovação da pintura cerimonial e histórica. A arte e a propaganda política. A preparação do romantismo pela revolução. Napoleão e a arte. A consolidação da burguesia como públicos de obras de arte. As exibições de arte e as academias. A reforma da educação artística.*
 
 >[!note] Resumo
->O capítulo V usa a Revolução Francesa como pivô para traçar uma história completa da arte e da literatura desde o classicismo do século XVIII até o naturalismo de Stendhal e Balzac, passando pelo Romantismo. O autor busca entender como as transformações políticas e econômicas geradas pela Revolução Francesa modificaram a relação entre artistas, públicos e instituições, e que estilos foram assim produzidos.
+>Neste capítulo, Hauser usa a Revolução Francesa como pivô para traçar uma história completa da arte e da literatura desde o classicismo do século XVIII até o naturalismo de Stendhal e Balzac, passando pelo Romantismo. O autor busca entender como as transformações políticas e econômicas geradas pela Revolução Francesa modificaram a relação entre artistas, públicos e instituições e que estilos foram assim produzidos.
 > 
 > **A ideia principal é que a Revolução não produziu uma arte nova de dentro para fora. Ao contrário, o estilo da arte revolucionária e napoleônica é o classicismo, herdado do Antigo Regime. Mas ainda assim a Revolução transformou significativamente as condições materiais e sociais da produção artística, porque ela dissolveu o mecenato e a corte como centros organizadores, estabilizou e ampliou o público burguês, transferiu ao Estado e ao mercado as funções que antes cabiam ao patrono particular, e, mais que tudo, liberou o artista de qualquer autoridade extrínseca, tornando o princípio da expressão individual o único critério da arte moderna. Foi a herança institucional e ideológica da Revolução, mais do que qualquer estilo específico, que constituiu para Hauser a verdadeira ruptura histórica.**
 

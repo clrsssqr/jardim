@@ -7,7 +7,7 @@ livro/obra: História Social da Literatura e da Arte
 ---
 #históriadaarte #arteesociedade #literatura #rococo #neoclassicismo #romantismo #hauser 
 
-Fonte: [[Hauser - História Social da Literatura e da Arte]]
+Fonte: [[🪨 Hauser - História Social da Literatura e da Arte]]
 
 
 >[!note] A leitura que Hauser faz da arte do século XVIII e do Romantismo é especialmente interessante, porque o fio central são as mudanças sociais e econômicas e, além disso, ele analisa sempre as artes visuais e a literatura. O autor acompanha toda mudança social do barroco cortesão para o Rococó, Neoclassicismo e Romantismo.

@@ -7,7 +7,7 @@ livro/obra: História Social da Literatura e da Arte
 ---
 #históriadaarte #arteesociedade #literatura #rococo #neoclassicismo #romantismo #hauser 
 
-Fonte: [[Hauser - História Social da Literatura e da Arte]]
+Fonte: [[🪨 Hauser - História Social da Literatura e da Arte]]
 
 # Capítulo II - O Novo Público Leitor
 

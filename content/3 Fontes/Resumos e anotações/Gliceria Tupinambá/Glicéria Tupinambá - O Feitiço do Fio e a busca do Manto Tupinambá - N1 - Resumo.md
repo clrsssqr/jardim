@@ -6,7 +6,7 @@ publish: false
 autor:
 livro/obra:
 ---
-Fonte: [[Glicéria Tupinambá - O Feitiço do Fio e a busca do Manto Tupinambá]]
+Fonte: [[🪨 Glicéria Tupinambá - O Feitiço do Fio e a busca do Manto Tupinambá]]
 
 ### Tese
 A dissertação sustenta que os mantos de penas tupinambás, comumente tidos nos museus como simples objetos etnográficos, são na verdade entidades dotadas de agência espiritual, cosmológica e política, capazes de comunicar-se com quem os visita (SILVA, 2024, p. 28-29). A autora, que é uma pesquisadora e artista tupinambá, propõe uma reconstrução da história de seu povo sob uma ótica indígena e feminina, contestando tanto a invisibilização das mulheres nos registros coloniais quanto a leitura unívoca de que os artefatos hoje custodiados por museus europeus resultam exclusivamente de espoliação (SILVA, 2024, p. 79-81). O trabalho defende, por fim, um modelo de relação colaborativa entre museus europeus e comunidades indígenas, fundamentado na escuta desses objetos como via legítima de conhecimento (SILVA, 2024, p. 98-100).

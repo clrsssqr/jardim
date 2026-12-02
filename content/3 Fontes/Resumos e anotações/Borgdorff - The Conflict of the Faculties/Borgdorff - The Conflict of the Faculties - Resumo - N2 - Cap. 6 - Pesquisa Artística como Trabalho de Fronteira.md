@@ -7,7 +7,7 @@ livro/obra: The Conflict of the Faculties
 ---
 #resumo #pesquisaartistica #borgdorff
 
-Fonte: [[Borgdorff - The Conflict of the Faculties - Perspectives on Artistic Research and Academia]]
+Fonte: [[🪨 Borgdorff - The Conflict of the Faculties - Perspectives on Artistic Research and Academia]]
 
 
 >[!note] Resumo
