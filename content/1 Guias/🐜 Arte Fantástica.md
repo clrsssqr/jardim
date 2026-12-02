@@ -1,5 +1,5 @@
 ---
-title: 🧭 Arte Fantástica
+title: 🐜 Arte Fantástica
 tipo: conceito
 status: broto
 publish: false
