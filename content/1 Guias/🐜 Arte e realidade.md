@@ -1,5 +1,5 @@
 ---
-title: 🪲 Arte e realidade
+title: 🐜 Arte e realidade
 tipo: conceito
 status: broto
 publish: true
