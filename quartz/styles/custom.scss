@@ -1,15 +1,6 @@
 @use "./variables.scss" as *;
 
-@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap");
-
 // put your custom CSS here!
-
-// Cores: fundo branco, texto preto (modo claro)
-:root[saved-theme="light"] {
-  --light: #ffffff;
-  --dark: #000000;
-  --darkgray: #000000;
-}
 
 @font-face {
   font-family: "OpenMoji";
@@ -26,7 +17,7 @@
 }
 
 body {
-  font-family: "OpenMoji", "Space Grotesk", var(--bodyFont);
+  font-family: "OpenMoji", var(--bodyFont);
 }
 
 h1,
@@ -36,7 +27,7 @@ h4,
 h5,
 h6,
 thead {
-  font-family: "OpenMoji", "Space Grotesk", var(--headerFont);
+  font-family: "OpenMoji", var(--headerFont);
 }
 
 a.broken {

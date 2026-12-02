@@ -22,12 +22,12 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: raleway
-      body: raleway medium
+      header: Space Grotesk
+      body: Space Grotesk
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#f5f1e5"
+        light: "#ffffff"
         lightgray: "#c4ba9e"
         gray: "#a79d83"
         darkgray: "#5d543c"
