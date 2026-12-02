@@ -16,86 +16,104 @@ publish: false
 
 SEMANA 1 - 13 JUL
 - [x] Rever parte sobre Borgdorff no capítulo 3 da tese - ATALHO (1 dia)
-- [ ] Gombrich - ATALHO - INTRO E CONCLUSÃO APENAS COMPLETO (3 dias)
+
 - [x] Substituir os nomes antigos das videoartes pelos novos nomes no capítulo 3 (1 dia)
 
-SEMANA 2 - 20 JUL
-- [ ] Rever seção 3.1.2 de acordo com o artigo em produção (1 dia)
-- [ ] Rever seção 3.1.3 de acordo com o artigo em produção (1 dia)
+- [x] Rever seção 3.1.2 de acordo com o artigo em produção (1 dia)
+- [x] Rever seção 3.1.3 de acordo com o artigo em produção (1 dia)
 - [x] 3.2 - Escrever intro eixo 1 - comparar com o artigo (1 dia)
 
 
- [ ] descrever tempos modernos - 1/2 dia
- [ ]  analisar tempos modernos - 1/2 dia
+SEMANA 2 - 20 JUL
+
+
+
+
+- [x] descrever tempos modernos - 1/2 dia
+
+- [x]  analisar tempos modernos - 1/2 dia
+
+- [x] descrever gondry - 1 dia
+	- [x] descrever cyriak - 1 dia
+	- [x]  descrever mcgloughlin 1 dia
+	- [x] analisar gondry - 1/2 dia
+	- [x] analisar ciryak 1/2 dia
+	- [x] analisar mcgloughlin - 1/2 dia
+	
+
 
 SEMANA 3 - 27 JUL
-- [ ] descrever gondry - 1 dia
-	- [ ] descrever cyriak - 1 dia
-	- [ ]  descrever mcgloughlin 1 dia
-	- [ ] analisar gondry - 1/2 dia
-	- [ ] analisar mcgloughlin - 1/2 dia
-	- [ ] escrever conclusão - 1/2 dia
+	- [X] escrever conclusão - 1/2 dia
+- [x] 3.3 escrever intro eixo 2 - 1/2 dia
+	- [x] 3.3.1 - mimetização de autenticidade (verificar artigo) 
+		- [x] escrever intro 1/4 dia
+		- [x] descrever obras 1/4 dia
+		- [x] analisar obras 1/4 
+		- [x] escrever conclusão 1/4
 
-SEMANA 4 - 3 AGO
-- [ ] 3.3 escrever intro eixo 2 - 1/2 dia
-	- [ ] 3.3.1 - mimetização de autenticidade (verificar artigo) 
-		- [ ] escrever intro 1/4 dia
-		- [ ] descrever obras 1/4 dia
-		- [ ] analisar obras 1/4 
-		- [ ] escrever conclusão 1/4
-	- [ ] 3.3.2 - tempo fantástico na America Latina (deixar por último)
-	- [ ] 3.3.3 - a narrativa de praia formosa
-		- [ ] descrever a obra 1/2 dia
-		- [ ] analisar a obra 1/2
-		- [ ] descrever comparação 1/2
-		- [ ] analisar comparação 1/3 
-		- [ ] escrever conclusão 1/3 
-	- [ ] 3.3.4 - limite do conceito
+
+- [ ] SEMANA 4 - 3 AGO	
+- [ ] 3.3.4 - limite do conceito
 		- [ ] descrever obra glicéria 1/2
 		- [ ] analisar obra glicéria 1/2
-		- [ ] escrever conclusão 1/3
-
-
-SEMANA 5 - 1O AGO
+		- [ ]  escrever conclusão 1/3
 	- [ ] 3.3.5 - IA 
 		- [ ] escrever intro (VERIFICAR ARTIGO) 1/4
 		- [ ] descrever obras 1/4
 		- [ ] analisar obras 1/4
 		- [ ] escrever conclusão 1/4
+- [ ] 	- [ ] 3.3.3 - a narrativa de praia formosa
+		- [ ] descrever a obra 1/2 dia
+		
+		- [ ]analisar a obra 1/2
+		- [ ] descrever comparação 1/2
+		- [ ] analisar comparação 1/3 
+		- [ ] escrever conclusão 1/3 
 - [ ] escrever conclusão do capítulo 1 DIA
-- [ ]  Escrever Conclusão 1 DIA
-- [ ] Escrever Intro 1 DIA
 
-SEMANA 6 E 7 - 17 E 24 DE AGOSTO
+SEMANA 5 e 6 - 1O AGO e 17 AGO
+
 - [ ] Filmar - 2 DIAS
 - [ ] Editar - 10 DIAS
 - [ ] Escrever capítulo 4 - 2 DIAS
+- [ ] Escrever Conclusão 1 DIA
+- [ ] Escrever Intro 1 DIA
+
+
+
+- [ ] 3.3.2 - tempo fantástico na América Latina (deixar por último)
 
 
 ## LIVRO ##
 
 ### Revisões###
 
-SEMANA 8 - 31 AGO
+SEMANA 7 -  24 DE AGOSTO
 - [ ] Revisar citações do último capítulo - 5 DIAS
 
-SEMANA 9 - 7 AGO
+SEMANA 8 - 31 AGO
 - [ ] Revisar páginas Argan 1 DIA
 - [ ] Revisar páginas Gombrich - 1 DIA
 - [ ] Revisar Fineman 1 DIA
 - [ ] Revisar Meliés 1 DIA
 - [ ] Listar imagens 1 DIA
 
-SEMANA 10 - 14 AGO
+SEMANA 9 - 7 SET
+
 - [ ] Verificar imagens 4 DIAS
 - [ ] Escrever introdução 1 DIA
 
-SEMANA 12 - 21 AGO
+
+SEMANA 10 - 14 SET
 - [ ] Escrever conclusão 1 DIA
+- [ ] - [ ] Gombrich - ATALHO - INTRO E CONCLUSÃO APENAS COMPLETO (3 dias)
 
 ### Escrita ###
 
 - [ ] Colocar observações de Gombrich - Arte e Ilusão 1 DIA
+
+
+SEMANA 11 - 21 SET
 - [ ] Colocar observações do livro sobre narrativa na pintura 1 DIA
 
 
