@@ -8,11 +8,11 @@ publish: true
 
 ## O que é isso aqui? ##
 
-Este espaço é um experimento onde vou compartilhar meu processo de pesquisa e arte publicamente (ainda que escondidinho), inspirada no conceito de jardim digital. Tem um quê de nostalgia dos sites que diziam "aqui você vai encontrar fotos minhas, letras de música" e um gif de um operário dizendo "este site está eternamente em construção". 
+Este espaço é um experimento onde vou compartilhar meu processo de pesquisa e de produção em arte publicamente (ainda que escondidinho), inspirada no conceito de jardim digital. Tem um quê de nostalgia dos sites que diziam "aqui você vai encontrar fotos minhas, letras de música" e um gif de um operário dizendo "este site está eternamente em construção". 
 
 A ideia é fugir da rigidez acadêmica e da performance das redes sociais. Aqui você vai encontrar pensamentos soltos e desestruturados e algumas coisas mais ajeitadinhas. Se tudo der certo. Veremos!
 
-Para começar, você pode ver abaixo [[content/index#^1e3819|como funciona]] o jardim virtual ou saber que ando fazendo por [[content/index#^65365d|agora]].
+Para começar, você pode ver abaixo [[content/index#^1e3819|como funciona]] o jardim virtual ou saber o que ando fazendo por [[content/index#^65365d|agora]].
 
 Se quiser trocar uma ideia sobre algo que viu aqui, fique à vontade para falar comigo! Meu  [[content/index#^be5bd5|email]] está lá embaixo.
 
