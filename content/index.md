@@ -32,7 +32,7 @@ A ideia é ir construindo conhecimento aos poucos, fora da ideia de timeline dos
 ### 🌳   Árvores - Ideias já elaboradas e organizadas#
 ### 🪨  Pedras  - Fontes de informação, não são para serem desenvolvidas#
 
-### 🧭 Guias  - Grupos temáticos#
+### 🐜 Guias  - Grupos temáticos#
 
 
 ___

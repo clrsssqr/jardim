@@ -2,7 +2,7 @@
 title: 🥜 A arte e o extratexto
 tipo: conceito
 status: semente
-publish: true
+publish: false
 ---
 [[Narrativa na Pintura]]
 [[Narrativa na Literatura]]

@@ -4,9 +4,7 @@ tipo: conceito
 status: broto
 publish: false
 ---
-
-
-Glicéria defende que os mantos Tupinambás, os assojabas, não são um objeto, são agentes. (Elaborar)
+Glicéria defende que os mantos Tupinambás, os *assojabas¨*, não são um objeto, são agentes. (Elaborar)
 
 É através da escuta do que os mantos falam que ela propõe uma história do povo Tupinambá à contrapelo e recupera a conhecimento de seu povo para reconstruir tais mantos.
 
@@ -28,7 +26,7 @@ Glicéria entende que os mantos que cria também são dotados de agência. Porqu
 
 > “O Manto em Movimento” foi composto de uma exposição de painéis em que são conectadas, por fios, minhas vivências, assim como de reflexões e de uma série de visitas do manto tupinambá da Serra do Padeiro, que eu confeccionei, à diferentes espaços, comunidades e instituições na cidade de São Paulo. Nele, o manto da Serra do Padeiro não foi guardado e imobilizado em só um espaço físico, mas circulou e foi acolhido em lugares onde podia se sentir bem – um hóspede que visita seus anfitriões e é grato por aquilo que podem lhe oferecer – um pouso, uma comida, um leito, uma conversa. E ele segue tecendo encontros. Aliado à luta e à resistência tupinambá, o projeto “O Manto em Movimento” convidou a refletir sobre modos expositivos, museológicos e sobre as relações entre arte, memória e patrimônio a partir da perspectiva indígena (p. 16)
 
-No filme [[Quando o Manto Fala e o Que o Manto Diz]], a artista narra um episódio que ilustra bem essa inadequação de suas obras de arte como obras de arte, que se passa quando alguém pede que ela mande uma fotografia do manto contra uma parede branca, o que causa graça à artista:
+No filme [[🪨 Quando o Manto Fala e o Que o Manto Diz]], a artista narra um episódio que ilustra bem essa inadequação de suas obras de arte como obras de arte, que se passa quando alguém pede que ela mande uma fotografia do manto contra uma parede branca, o que causa graça à artista:
 
 > (0:06.30) "Um dia a menina me pediu... a gente tava vendo a questão da imagem (...) que ela queria que eu arranjasse um parede branca (!) pra tirar foto do manto (..) "eu preciso do manto numa parede branca"... ô, meu amor! Sabe onde eu tô? Eu falei: "Deixa eu te falar... assim, parede branca você só vai encontrar no museu (...) E o manto, na verdade, faz parte da natureza. Então quem portava ele é uma espécie que ia imburtar (sic) na mata, na natureza. Então ele era a natureza e a natureza era ele. Então não faz sentido ele na parede branca. " 
 > 
@@ -60,13 +58,7 @@ Por fim, a reflexão que se faz neste ponto da pesquisa é que o fantástico pod
 
 
 
-
-
-
-
-
-
-
+----------
 
 
 
@@ -144,7 +136,7 @@ Ao posicionar-se como um ato de resistência e reapropriação, este trabalho ta
 
 ---
 
-Fonte: [[Quando o Manto Fala e o Que o Manto Diz]]
+Fonte: [[🪨 Quando o Manto Fala e o Que o Manto Diz]]
 
 (0:06.30) "Um dia a menina me pediu... a gente tava vendo a questão da imagem (...) que ela queria que eu arranjasse um parede branca (!) pra tirar foto do manto (..) "eu preciso do manto numa parede branca"... ô, meu amor! Sabe onde eu tô? Eu falei: "Deixa eu te falar... assim, parede branca você só vai encontrar no museu (...) E o manto, na verdade, faz parte da natureza. Então quem portava ele é uma espécie que ia imburtar (sic) na mata, na natureza. Então ele era a natureza e a natureza era ele. Então não faz sentido ele na parede branca. " 
 

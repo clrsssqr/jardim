@@ -1,5 +1,5 @@
 ---
-title: Melquior-Bonnet - The Mirror - A History (Parte 1)
+title: 🪨 Melquior-Bonnet - The Mirror - A History (Parte 1)
 tipo: fonte
 status: semente
 publish: true

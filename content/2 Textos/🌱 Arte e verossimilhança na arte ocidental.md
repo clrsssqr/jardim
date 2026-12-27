@@ -4,7 +4,6 @@ tipo: conceito
 status: broto
 publish: true
 ---
-
 Pretende-se aqui traçar um breve percurso da relação da arte europeia ocidental com a **verossimilhança**, desde a pintura do século XIII ao século XVIII, passando pelas imagens técnicas no século XIX e a arte contemporânea no século XX até chegar às imagens de IA que simulam a fotografia no século XXI.
 
 Representação e verossimilhança são termos muito utilizados na teoria da arte e muitas vezes são confundidos. Na verdade, a representação é a relação sígnica pela qual elementos visuais substituem ou evocam algo, como um objeto ou uma ideia. Ao passo que a verossimilhança é um regime de credibilidade historicamente situado — um pacto, já distinguido por Aristóteles entre o verossímil e o verdadeiro —, que varia conforme a cultura, a época e o meio (pictórico, fotográfico, cinematográfico). Elaborei melhor essa diferença [[🌱 Diferença entre representação e verossimilhança na arte|aqui]].

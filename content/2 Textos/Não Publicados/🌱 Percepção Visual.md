@@ -2,7 +2,7 @@
 title: 🌱 Percepção Visual
 tipo: conceito
 status: broto
-publish: true
+publish: false
 ---
 * [[🌱 Percepção visual humana como algoritmo]]
 A comparação da percepção visual humana a algoritmos e ao processamento computacional de dados é a base da **Teoria Computacional da Mente** e da **ciência cognitiva moderna**. Essa perspectiva ganhou força a partir da década de 1960. 

@@ -2,7 +2,7 @@
 title: 🌱 Sonhos e visões na psicanálise e psicologia
 tipo: conceito
 status: broto
-publish: true
+publish: false
 ---
 **Sigmund Freud** (O "Trabalho do Sonho")
 Em seu livro *A Interpretação dos Sonhos* (1900), Freud entende o sonho como uma forma de pensamento visual. Como o inconsciente não pode se expressar em palavras diretas devido à censura psíquica, ele usa um *algoritmo*"* próprio de tradução visual baseado em dois mecanismos:

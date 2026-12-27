@@ -2,7 +2,7 @@
 title: 🌱 Sonhos e visões em culturas não-ocidentais
 tipo: conceito
 status: broto
-publish: true
+publish: false
 ---
 #### Perspectivas Antropológicas e Biopsicossociais#
 

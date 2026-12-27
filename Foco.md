@@ -1,8 +1,5 @@
-Escrever artigo modernidade . artigos
 
-Depois:
-Editar novos vídeo . tese
-Fazer identidade visual canal fantástico . fantástico
+
 
 
 
@@ -10,27 +7,38 @@ Fazer identidade visual canal fantástico . fantástico
 
 # Projetos
 
-1. Tese
-2. Artigos
-3. Livro
-4. Fantástico
-5. Design Inútil
-6. Degooglar
-7. Canal Para as Crianças
+1. Tese (aguardando projetor)
+2. Artigo 2 (arguardando Reisla
+3. Artigo 3 -Ajustar
+4. Livro (Fazer lista do que falta para o livro)
+5. Fantástico (Gravar áudios)
+6. Jardim Digital (Escrever sementes de literatura fantástica)
+7. Design Inútil (Aguardando)
 
 ___
 
 # Prioridades
 
-1. Terminar o segundo artigo e submeter
-2. Fazer a identidade visual do canal (pensando em vídeo)
-3. Terminar o segundo artigo e submeter
-4. Editar os últimos vídeos
-5. Filmar últimos vídeos
-6. Editar obra final
-7. Escrever artigos restantes
-8. Escrever último capítulo
-9. Escrever livro
+1. Tese - terminar vídeo (esperando projetor)
+2. Artigo 2 - Terminar o segundo artigo e submeter (esperando Reisla responder)
+3. Artigo 3 - Ajustar 
+4. Arte Fantástica - gravar som do vídeo
+5. Livro - Situar novamente - o que falta?
+6. Jardim - digital - decupar Artigo 1
+
+
+___
+
+# Jardim Digital
+
+1. Decupar Artigo 1
+	1. Todorov
+	2. Bessière
+	3. Autores das coletâneas
+	4. Autores 
+	5. Gonçalves
+
+
 
 
 
