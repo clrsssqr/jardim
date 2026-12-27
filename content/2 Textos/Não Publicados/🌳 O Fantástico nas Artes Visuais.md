@@ -1,5 +1,5 @@
 ---
-title: 🌱 O Fantástico nas Artes Visuais
+title: 🌳 O Fantástico nas Artes Visuais
 tipo: conceito
 status: broto
 publish: true
@@ -8,7 +8,7 @@ publish: true
 > [!NOTA]
 > Este texto, que aqui está exibido mais como uma colagem de outros textos, foi publicado em forma de artigo na *Revista Imagem* em Novembro de 2026 e está disponível neste [[O+Fantástico+nas+Artes+Visuais.pdf|link]]. Aqui ele está relacionado aos outros textos deste jardim, com possibilidade de aprofundar algumas questões ou esmiuçar referências.
 
-Este texto nasceu como uma tentatica de saber se é possível falar de fantástico visual ou arte fantástica com o mesmo rigor e riqueza que o termo *fantástico* desfruta há mais de um século na teoria literária. Eu parto de um interesse pessoal em um tipo de poética que faz questionar a realidade e começo já tendo esboçado uma resposta teórico-artística na minha pesquisa de mestrado, quando investiguei a poética do tempo fantástico na arte em vídeo. Agora estou no doutorado, novamente às voltas com [[Tempo Fantático]], e resolvi aprofundar essa questão teórica específica do fantástico nas artes visuais no primeiro capítulo da tese que será defendida em 2027. 
+Este texto nasceu da curiosidade de saber se é possível falar de fantástico visual ou arte fantástica com o mesmo rigor e riqueza que o termo *fantástico* desfruta há mais de um século na teoria literária. Eu parto de um interesse pessoal em um tipo de poética que faz questionar a realidade e começo já tendo esboçado uma resposta teórico-artística na minha pesquisa de mestrado, quando investiguei a poética do tempo fantástico na arte em vídeo. Agora estou no doutorado, novamente às voltas com [[Tempo Fantático]], e resolvi aprofundar essa questão teórica específica do fantástico nas artes visuais no primeiro capítulo da tese que será defendida em 2027. 
 
 A revisão teórica terminou por concluir que o termo *Arte Fantástica* é utilizado para falar de certo gênero de [[Ilustrações de fantasia comumente chamadas de Arte Fantástica|ilustrações de fantasia]] com alta influência do imaginário gótico e que tem como grande expoente [[Frank Frazetta]] e que não tem nada a ver com o que tratamos como fantástico aqui. 
 
