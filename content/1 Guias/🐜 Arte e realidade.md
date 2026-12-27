@@ -1,7 +1,7 @@
 ---
 title: 🐜 Arte e realidade
 tipo: conceito
-status: broto
+status: trilha
 publish: true
 ---
 

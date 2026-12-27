@@ -1,8 +1,8 @@
 ---
 title: 🐜 Arte Fantástica
 tipo: conceito
-status: broto
-publish: false
+status: trilha
+publish: true
 ---
 Essa guia fala sobre arte fantástica a partir de uma homologia entre literatura e artes visuais.
 
