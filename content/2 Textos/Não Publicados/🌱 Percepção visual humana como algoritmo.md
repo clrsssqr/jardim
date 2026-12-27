@@ -2,7 +2,7 @@
 title: 🌱 Percepção visual humana como algoritmo
 tipo: conceito
 status: broto
-publish: true
+publish: false
 ---
 Os autores e pesquisadores mais importantes que traçaram esse paralelo são:
 
