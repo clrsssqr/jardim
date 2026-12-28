@@ -18,22 +18,24 @@ ___
 ## Como funciona? ##
 
 ^2a0c57
-
-
 A ideia é ir construindo conhecimento aos poucos, fora da ideia de timeline dos blogs e das redes sociais. Por isso os textos são classificados conforme o grau de maturidade:
 
 ^1e3819
 ### 🥜  Sementes ###
 Ideias iniciais, primeiros pensamentos ou análises de fontes.
 
+
 ### 🌱  Brotos
 Textos que já articulam ideias, mas ainda em desenvolvimento.
+
 
 ### 🌳   Árvores
 Ideias já mais elaboradas e organizadas.
 
+
 ### 🪨  Pedras
 São fontes, não são para serem desenvolvidas, mas são citados em outros textos.
+
 
 ### 🐜Trilhas
 São os grupos temáticos principais.
@@ -43,7 +45,6 @@ ___
 ## Agora ##
 
 ^65365d
-
 O que ando fazendo:
 
 - Pesquisa de doutorado teórico-artística sobre o tempo e o fantástico nas imagens técnicas.
