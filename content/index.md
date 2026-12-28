@@ -2,7 +2,6 @@
 title: Olá!
 publish: true
 ---
-
 [[#O que é isso aqui?]] . [[#Como funciona?]] . [[#Agora]] . [[#Contato]]
 
 ## O que é isso aqui? ##
@@ -13,7 +12,7 @@ A ideia é fugir da rigidez acadêmica e da performance das redes sociais. Aqui 
 
 Para começar, você pode ver abaixo [[content/index#^1e3819|como funciona]] o jardim virtual ou saber o que ando fazendo por [[content/index#^65365d|agora]].
 
-Se quiser trocar uma ideia sobre algo que viu aqui, fique à vontade para falar comigo! Meu  [[content/index#^be5bd5|email]] está lá embaixo.
+Se quiser trocar uma ideia sobre algo que viu aqui, fique à vontade para falar comigo! Meu [[content/index#^be5bd5|email]] está lá embaixo.
 
 ___
 ## Como funciona? ##

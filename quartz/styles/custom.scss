@@ -36,3 +36,16 @@ a.broken {
   pointer-events: none;
   text-decoration: none;
 }
+
+// Margem lateral da coluna do meio (texto)
+.page > #quartz-body .center {
+  padding-left: 3rem;
+  padding-right: 3rem;
+}
+
+@media all and ($mobile) {
+  .page > #quartz-body .center {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
