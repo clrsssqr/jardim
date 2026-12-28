@@ -69,6 +69,13 @@ a.broken {
 
 .callout .callout-content {
   font-size: 0.85rem;   // tamanho da fonte do texto
+}
+
+.callout .callout-content,
+.callout .callout-content p,
+.callout .callout-content li,
+.callout .callout-content ul,
+.callout .callout-content ol {
   color: #533682;       // cor do texto
 }
 
