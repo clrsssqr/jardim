@@ -10,7 +10,7 @@ publish: true
 
 Este texto nasceu da curiosidade de saber se é possível falar de fantástico visual ou arte fantástica com o mesmo rigor e riqueza que o termo *fantástico* desfruta há mais de um século na teoria literária. O que me motiva é um interesse pessoal por um tipo de poética que perturba nossa percepção da realidade. 
 
-Mas é verdade que eu começo já tendo esboçado uma resposta teórica e artística na minha pesquisa de mestrado, quando investiguei a poética do tempo fantástico na arte em vídeo (você pode ver a série de videoartes *O Tempo Fantástico* [aqui]([url](https://www.clarissesiqueira.com/otf)) ). Agora estou no doutorado, novamente às voltas com [[Tempo Fantático]], e resolvi aprofundar essa questão teórica específica do fantástico nas artes visuais no primeiro capítulo da tese, que será defendida em meados de 2027. 
+Mas é verdade que eu começo já tendo esboçado uma resposta teórica e artística na minha pesquisa de mestrado, quando investiguei a poética do tempo fantástico na arte em vídeo (você pode ver a série de videoartes *O Tempo Fantástico* [aqui]([url](https://www.clarissesiqueira.com/otf)) ). Agora estou no doutorado, novamente às voltas com [[Tempo Fantástico]], e resolvi aprofundar essa questão teórica específica do fantástico nas artes visuais no primeiro capítulo da tese, que será defendida em meados de 2027. 
 
 A revisão teórica terminou por concluir que o termo *Arte Fantástica* é utilizado para falar de certo gênero de [[Ilustrações de fantasia comumente chamadas de Arte Fantástica|ilustrações de fantasia]] com alta influência do imaginário gótico, que tem como grande expoente [[Frank Frazetta]]. Esse tipo de arte não tem nada a ver com o que tratamos como fantástico aqui. 
 
