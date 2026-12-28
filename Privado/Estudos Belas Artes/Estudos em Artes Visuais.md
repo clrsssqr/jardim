@@ -33,4 +33,6 @@ Criação Pictórica - aprender técnicas - Rosiane. Terminar semestre com uma o
 Plástica 1 - Composições e cor. Trabalhar aspecto gráfico, mais que pictórico. Terminar com 6 artes gráficas no que quero fazer.
 
 Oficina de criação 3D - Introdução à escultura. Seguir programa. Se der, adaptar para temas meus. Terminar com uma escultura.
-[21:04, 26/12/2026] Clarisse Siqueira: Depois do básico - rosto, figura humana e pose.
+
+
+Depois do básico - rosto, figura humana e pose.
