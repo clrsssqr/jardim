@@ -50,3 +50,24 @@ a.broken {
     padding-right: 0;
   }
 }
+
+// Estilo dos blocos de destaque (callouts)
+.callout[data-callout] {
+  --color: #ffffff;   // cor do título e do ícone
+  --border: #08d996;  // cor da borda
+  --bg: #08d996;      // cor de fundo da caixa
+}
+
+.callout {
+  border-width: 0px;    // espessura da borda
+  border-radius: 3px;   // arredondamento dos cantos
+}
+
+.callout .callout-title-inner {
+  font-size: 1.1rem;    // tamanho da fonte do título
+}
+
+.callout .callout-content {
+  font-size: 0.85rem;   // tamanho da fonte do texto
+  color: #62357c;       // cor do texto
+}
