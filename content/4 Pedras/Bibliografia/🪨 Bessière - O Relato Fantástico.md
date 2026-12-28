@@ -1,10 +1,10 @@
 ---
-title: 🪨 Bessière - Le Rècit Fantastique
+title: 🪨 Bessière - O Relato Fantástico
 tipo: fonte
 status: semente
 publish: true
-autor: Todorov
-livro/obra: Introdução à literatura fantástica
+autor: Irène Bessière
+livro/obra: "O relato fantástico: forma mista do caso e da adivinha"
 ---
 BESSIÈRE, Irène. 
 *O relato fantástico: forma mista do caso e da adivinha* 

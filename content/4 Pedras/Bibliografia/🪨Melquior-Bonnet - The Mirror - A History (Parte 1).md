@@ -1,7 +1,7 @@
 ---
 title: 🪨 Melquior-Bonnet - The Mirror - A History (Parte 1)
 tipo: fonte
-status: semente
+status: pedra
 publish: true
 autor: Sabine Melchior-Bonnet
 livro/obra: "The Mirror: A History"

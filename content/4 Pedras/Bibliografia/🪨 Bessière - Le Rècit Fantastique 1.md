@@ -1,10 +1,10 @@
 ---
 title: 🪨 Bessière - Le Rècit Fantastique
 tipo: fonte
-status: semente
+status: pedra
 publish: true
-autor: Todorov
-livro/obra: Introdução à literatura fantástica
+autor: Irène Bessière
+livro/obra: "*Le Recit Fantastique: la poétique de l'incertain*"
 ---
 BESSIÈRE, Irène. 
 *Le Recit Fantastique: la poétique de l'incertain* 

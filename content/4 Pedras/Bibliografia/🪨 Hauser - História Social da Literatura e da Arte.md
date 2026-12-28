@@ -1,6 +1,6 @@
 ---
 tipo: fonte
-status: semente
+status: pedra
 publish: true
 autor: Hauser
 livro/obra: História Social da Literatura e da Arte

@@ -1,7 +1,7 @@
 ---
 title: 🪨 Todorov - Introdução à literatura fantástica
 tipo: fonte
-status: semente
+status: pedra
 publish: true
 autor: Todorov
 livro/obra: Introdução à literatura fantástica

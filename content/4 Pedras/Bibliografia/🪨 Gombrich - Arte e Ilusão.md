@@ -1,6 +1,6 @@
 ---
 tipo: fonte
-status: semente
+status: pedra
 publish: true
 autor: Gombrich
 livro/obra: Arte e Ilusão

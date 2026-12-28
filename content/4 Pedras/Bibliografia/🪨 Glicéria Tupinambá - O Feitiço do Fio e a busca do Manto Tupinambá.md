@@ -1,7 +1,7 @@
 ---
 title: 🪨 Glicéria Tupinambá - O Feitiço do Fio e a busca do Manto Tupinambá
 tipo: fonte
-status: semente
+status: pedra
 publish: false
 autor: Glicéria Tupinambá
 livro/obra: O Feitiço do Fio e a busca do Manto Tupinambá

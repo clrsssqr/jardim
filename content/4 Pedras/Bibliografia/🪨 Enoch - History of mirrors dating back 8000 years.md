@@ -1,7 +1,7 @@
 ---
 title: 🪨 Enoch - History of mirrors dating back 8000 years
 tipo: fonte
-status: semente
+status: pedra
 publish: true
 autor: " Jay M. Enoch"
 livro/obra: History of Mirrors Dating Back 8000 Years
