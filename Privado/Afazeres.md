@@ -52,24 +52,24 @@ SEMANA 3 - 27 JUL
 		- [x] escrever conclusão 1/4
 
 
-- [ ] SEMANA 4 - 3 AGO	
-- [ ] 3.3.4 - limite do conceito
+- [x] SEMANA 4 - 3 AGO	
+- [x] 3.3.4 - limite do conceito
 		- [ ] descrever obra glicéria 1/2
 		- [ ] analisar obra glicéria 1/2
 		- [ ]  escrever conclusão 1/3
-	- [ ] 3.3.5 - IA 
+	- [x] 3.3.5 - IA 
 		- [ ] escrever intro (VERIFICAR ARTIGO) 1/4
 		- [ ] descrever obras 1/4
 		- [ ] analisar obras 1/4
 		- [ ] escrever conclusão 1/4
-- [ ] 	- [ ] 3.3.3 - a narrativa de praia formosa
+- [x] 	- [ ] 3.3.3 - a narrativa de praia formosa
 		- [ ] descrever a obra 1/2 dia
 		
 		- [ ]analisar a obra 1/2
 		- [ ] descrever comparação 1/2
 		- [ ] analisar comparação 1/3 
 		- [ ] escrever conclusão 1/3 
-- [ ] escrever conclusão do capítulo 1 DIA
+- [x] escrever conclusão do capítulo 1 DIA
 
 SEMANA 5 e 6 - 1O AGO e 17 AGO
 

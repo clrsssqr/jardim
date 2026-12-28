@@ -1,8 +1,7 @@
 ---
-title: _
+title: Jardim da Clarisse
 publish: true
 ---
-
 
 [[#O que é isso aqui?]] . [[#Como funciona?]] . [[#Agora]] . [[#Contato]]
 
@@ -25,16 +24,22 @@ ___
 A ideia é ir construindo conhecimento aos poucos, fora da ideia de timeline dos blogs e das redes sociais. Por isso os textos são classificados conforme o grau de maturidade:
 
 ^1e3819
-### 🥜  Sementes  - Ideias a serem desenvolvidas#
+### 🥜  Sementes ###
+Ideias iniciais, primeiros pensamentos ou análises de fontes.
 
-### 🌱  Brotos - Textos em desenvolvimento #
+### 🌱  Brotos
+Textos que já articulam ideias, mas ainda em desenvolvimento.
 
-### 🌳   Árvores - Ideias já elaboradas e organizadas#
-### 🪨  Pedras  - Fontes de informação, não são para serem desenvolvidas#
+### 🌳   Árvores
+Ideias já mais elaboradas e organizadas.
 
-### 🐜 Guias  - Grupos temáticos#
+### 🪨  Pedras
+São fontes, não são para serem desenvolvidas, mas são citados em outros textos.
 
+### 🐜Trilhas
+São os grupos temáticos principais.
 
+%%Essa ideia do jardim foi desenvolvida por%%
 ___
 ## Agora ##
 
@@ -43,10 +48,10 @@ ___
 O que ando fazendo:
 
 - Pesquisa de doutorado teórico-artística sobre o tempo e o fantástico nas imagens técnicas.
-- Estudando modos mais acessíveis de realidade aumentada pela web (webAR)
-- Entendendo na prática os jardins digitais
+- Entendendo na prática os jardins digitais.
 - Design pela [Ventarola](httpwww.ventarola.com), em marcha lenta por motivos de doutorado e de vida.
 - Dando aula de *motion design* de vez em quando na graduação e pós-graduação da ECDD.
+- Estudando modos mais acessíveis de realidade aumentada pela web (webAR) *meio parado).
 
 ___
 ## Contato ##
@@ -55,3 +60,5 @@ contato@clarissesiqueira.com ^be5bd5
 
 
 ![[autorretratoia_600.png|307]]
+
+[[🥜 Autoretrato com IA]]
