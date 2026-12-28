@@ -33,17 +33,16 @@ Ideias já mais elaboradas e organizadas.
 
 
 ### 🪨  Pedras
-São fontes, não são para serem desenvolvidas, mas são citados em outros textos.
+São fontes. Não são para serem desenvolvidas, mas são citadas em outros textos.
 
 
 ### 🐜Trilhas
-São os grupos temáticos principais.
+São os grupos temáticos principais, para quem estiver interessado em um assunto específico poder encontrar com mais facilidade.
 
 %%Essa ideia do jardim foi desenvolvida por%%
 ___
 ## Agora ##
 
-^65365d
 O que ando fazendo:
 
 - Pesquisa de doutorado teórico-artística sobre o tempo e o fantástico nas imagens técnicas.
