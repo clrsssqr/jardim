@@ -30,8 +30,10 @@ thead {
   font-family: "OpenMoji", var(--headerFont);
 }
 
-a.broken {
+a.broken,
+a.internal.broken {
   color: #533682;
+  opacity: 1;
   cursor: default;
   pointer-events: none;
   text-decoration: none;

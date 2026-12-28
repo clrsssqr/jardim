@@ -8,7 +8,7 @@ publish: true
 > [!NOTA]
 > Este texto, que aqui está exibido mais como uma colagem de outros textos, foi publicado como artigo na *Revista Imagem* em Novembro de 2026 e está disponível neste [[O+Fantástico+nas+Artes+Visuais.pdf|link]]. Aqui ele está fragmentado e relacionado a outros textos deste jardim — perde o fluxo de leitura e as conclusões explícitas, mas ganha a possibilidade de aprofundar algumas questões e de esmiuçar referências.
 
-Este texto nasceu da curiosidade de saber se é possível falar de fantástico visual ou arte fantástica com o mesmo rigor e riqueza que o termo *fantástico* desfruta há mais de um século na teoria literária. O que me motiva é um interesse pessoal por um tipo de poética que perturba nossa percepção da realidade. 
+Esta investigação nasceu da curiosidade de saber se é possível falar de fantástico visual ou arte fantástica com o mesmo rigor e riqueza que o termo *fantástico* desfruta há mais de um século na teoria literária. O que me motiva é um interesse pessoal por um tipo de poética que perturba nossa percepção da realidade. 
 
 Mas é verdade que eu começo já tendo esboçado uma resposta teórica e artística na minha pesquisa de mestrado, quando investiguei a poética do tempo fantástico na arte em vídeo (você pode ver a série de videoartes *O Tempo Fantástico* [aqui]([url](https://www.clarissesiqueira.com/otf)) ). Agora estou no doutorado, novamente às voltas com [[Tempo Fantástico]], e resolvi aprofundar essa questão teórica específica do fantástico nas artes visuais no primeiro capítulo da tese, que será defendida em meados de 2027. 
 
