@@ -17,7 +17,6 @@ Se quiser trocar uma ideia sobre algo que viu aqui, fique à vontade para falar 
 ___
 ## Como funciona? ##
 
-^2a0c57
 A ideia é ir construindo conhecimento aos poucos, fora da ideia de timeline dos blogs e das redes sociais. Por isso os textos são classificados conforme o grau de maturidade:
 
 ^1e3819
