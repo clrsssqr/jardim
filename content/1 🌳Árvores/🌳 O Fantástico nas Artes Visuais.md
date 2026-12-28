@@ -6,7 +6,7 @@ publish: true
 ---
 
 > [!NOTA]
-> Este texto, que aqui está exibido mais como uma colagem de outros textos, foi publicado como artigo na *Revista Imagem* em Novembro de 2026 e está disponível neste [[O+Fantástico+nas+Artes+Visuais.pdf|link]]. O resumo do artigo pode ser lido [[🍎🍑🍊🍋🍏🍐🍇🍒 O Fantástico nas Artes Visuais#^resumo1|neste outro link]] . Aqui ele está fragmentado e relacionado a outros textos deste jardim — perde o fluxo de leitura e as conclusões explícitas, mas ganha a possibilidade de aprofundar algumas questões e de esmiuçar referências. 
+> Este texto, que aqui está exibido mais como uma colagem de outros textos, foi publicado como artigo na *Revista Imagem* em Novembro de 2026 e está disponível neste [[O+Fantástico+nas+Artes+Visuais.pdf|link]]. O resumo do artigo pode ser lido [[🍎 O Fantástico nas Artes Visuais#^resumo1|neste outro link]] . Aqui ele está fragmentado e relacionado a outros textos deste jardim — perde o fluxo de leitura e as conclusões explícitas, mas ganha a possibilidade de aprofundar algumas questões e de esmiuçar referências. 
  
 
 Esta investigação nasceu da curiosidade de saber se é possível falar de fantástico visual ou arte fantástica com o mesmo rigor e riqueza que o termo *fantástico* desfruta há mais de um século na teoria literária. O que me motiva é um interesse pessoal por um tipo de poética que perturba nossa percepção da realidade (principalmente a percepção do tempo)[^1]. %%incluir depois uma nota só sobre exemplos de imagens fantásticas%%
