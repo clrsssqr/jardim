@@ -71,3 +71,16 @@ a.broken {
   font-size: 0.85rem;   // tamanho da fonte do texto
   color: #533682;       // cor do texto
 }
+
+// Espaço interno dos callouts
+.callout {
+  padding: 1.5rem;          // laterais (esquerda e direita)
+}
+
+.callout .callout-title {
+  padding-top: 1.5rem;        // espaço acima do título
+}
+
+.callout .callout-content {
+  padding-bottom: 1.5rem;     // espaço abaixo do texto
+}
