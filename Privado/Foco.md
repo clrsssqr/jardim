@@ -1,14 +1,11 @@
 
 
-
-
-
 ---
 
 # Projetos
 
 1. Tese (aguardando projetor)
-2. Artigo 2 (arguardando Reisla
+2. Artigo 2 (arguardando Reisla)
 3. Artigo 3 -Ajustar
 4. Livro (Fazer lista do que falta para o livro)
 5. Fantástico (Gravar áudios)
