@@ -34,7 +34,7 @@ configuration:
         dark: "#000000"
         secondary: "#fc2c84"
         tertiary: "#08d996"
-        highlight: "#08d996"
+        highlight: 
         textHighlight: "#00ffae"
       darkMode:
         light: "#161618"
