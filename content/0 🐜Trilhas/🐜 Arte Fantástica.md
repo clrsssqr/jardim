@@ -4,10 +4,11 @@ tipo: conceito
 status: trilha
 publish: true
 ---
-Essa guia fala sobre arte fantástica a partir de uma homologia entre literatura e artes visuais.
+Essa trilha fala sobre arte fantástica. Tanto sobre meu conceito de arte fantástica baseado na antinomia, a partir da teoria literária de Irène Bessière, quanto sobre teoria literária do fantástico, além de várias outras questões relacionadas à modernidade e à relação entre arte e realidade (percepção visual, realismo, verossimilhança, técnicas de produção da imagem...).
 
 
 * [[🌳 O Fantástico nas Artes Visuais]]
+* [[🌱  Arte e Realidade]]
 * [[A modernidade e o fantástico]]
 * [[O Tempo Fantástico]]
 
