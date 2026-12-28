@@ -2,7 +2,7 @@
 title: 🍎🍑🍊🍋🍏🍐🍇🍒 O Fantástico nas Artes Visuais
 tipo: fonte
 status: fruto
-publish: false
+publish: true
 autor: Clarisse Siqueira
 livro/obra: O Fantástico nas Artes Visuais
 ---
