@@ -1,5 +1,5 @@
 ---
-title: 🍎🍑🍊🍋🍏🍐🍇🍒 O Fantástico nas Artes Visuais
+title: 🍎 O Fantástico nas Artes Visuais
 tipo: fonte
 status: fruto
 publish: true
