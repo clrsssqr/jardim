@@ -93,3 +93,10 @@ a.internal.broken {
 .callout .callout-content {
   padding-bottom: 0rem;     // espaço abaixo do texto
 }
+
+// Emojis nos nomes das pastas do menu lateral
+.explorer .folder-container div > a,
+.explorer .folder-container div > button,
+.explorer .folder-container div > button span {
+  font-family: "OpenMoji", var(--headerFont);
+}
